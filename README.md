@@ -1,7 +1,7 @@
 ## Hi, I'm Shubh 👋
 
 <!-- Introduction -->
-- 🖥 I'm a self-taught `Developer` and `UI/UX designer`
+- 🖥 Self-taught developer turned UI/UX designer.
 - 🐦 I am most active here on [X](https://twitter.com/shubhstwt)
 - ✨ Design Related [Behance](https://www.behance.net/uxshubh)
 - 🌈 Checkout my VSCode theme [lazyvim](https://marketplace.visualstudio.com/items?itemName=ShubhSharma.lazyvim-theme)
